@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Room utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Used hours",
+    "default": 96.0
+   },
+   {
+    "label": "Available hours",
+    "default": 120.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Patients per day",
+  "unit": "patients",
+  "fields": [
+   {
+    "label": "Appointments week",
+    "default": 310.0
+   },
+   {
+    "label": "Days",
+    "default": 5.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average wait",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Total wait minutes",
+    "default": 1240.0
+   },
+   {
+    "label": "Patients",
+    "default": 62.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "No-show rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "No-shows",
+    "default": 18.0
+   },
+   {
+    "label": "Appointments",
+    "default": 328.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Revenue per room hour",
+  "unit": "\u20ac/hour",
+  "fields": [
+   {
+    "label": "Revenue week (\u20ac)",
+    "default": 18400.0
+   },
+   {
+    "label": "Room hours",
+    "default": 96.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Recall due",
+  "unit": "patients",
+  "fields": [
+   {
+    "label": "Patients due recall",
+    "default": 420.0
+   },
+   {
+    "label": "Contacted",
+    "default": 260.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Treatment plan acceptance",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Accepted",
+    "default": 54.0
+   },
+   {
+    "label": "Proposed",
+    "default": 81.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Consumables per patient",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Consumables (\u20ac)",
+    "default": 1980.0
+   },
+   {
+    "label": "Patients",
+    "default": 310.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Recall revenue potential",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Due patients",
+    "default": 160.0
+   },
+   {
+    "label": "Average visit (\u20ac)",
+    "default": 65.0
+   },
+   {
+    "label": "Return rate (%)",
+    "default": 55.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Staff ratio",
+  "unit": "patients per clinician",
+  "fields": [
+   {
+    "label": "Patients day",
+    "default": 62.0
+   },
+   {
+    "label": "Clinicians",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Overrun minutes day",
+  "unit": "min",
+  "fields": [
+   {
+    "label": "Appointments",
+    "default": 62.0
+   },
+   {
+    "label": "Overrun each min",
+    "default": 2.4
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Break-even appointments",
+  "unit": "per day",
+  "fields": [
+   {
+    "label": "Fixed costs day (\u20ac)",
+    "default": 2900.0
+   },
+   {
+    "label": "Margin per visit (\u20ac)",
+    "default": 52.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
